@@ -85,6 +85,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [attn](https://github.com/SolenesInc/attn/tree/main/mobile/app) - Phone app for an agent-session hub, on native Effect UI with encrypted push.
 - [Bafle](https://github.com/5h1rU/bafle/tree/main/packages/web) - Audius music player whose pages swap only once data and art are ready.
 - [blank](https://github.com/acoyfellow/blank) - Task board for parallel coding agents on a Cloudflare Durable Object.
+- [Bunnings Lite](https://github.com/tim-smart/bunnings-lite) - Hardware store client with favourites synced through an encrypted event log.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe and meal planner with encrypted sync.
 - [Claptraps](https://github.com/eersnington/rivet-claptrap) - Client that streams and steers background AI agents.
 - [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench) - Databricks analytics starter with Genie chat and maps.
@@ -95,11 +96,13 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [LiSCA](https://github.com/keejkrej/lisca) - Microscopy analysis desktop apps for live-cell imaging.
 - [MCP Gateway](https://github.com/zaherg/mcp-gateway) - macOS menu-bar app for sharing MCP servers, built on Electrobun.
 - [Munch Manor](https://github.com/Tanner-Scadden/munch-manor) - Co-op pixel-art zombie shooter with seeded replays.
+- [OpenAgents](https://github.com/OpenAgentsInc/openagents) - Open coding agents whose web, mobile, and desktop surfaces share one Effect UI frontend.
 - [Optio](https://github.com/mariusom/optio) - Time and motion study app for phones on the shop floor.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Site migrating from Foldkit page by page, with both running side by side.
-- [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-dashboard) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
+- [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
+- [SellMyLot](https://github.com/nikhilsnayak/sellmylot) - Live auctions on Cloudflare Durable Objects, with last-second bids extending the clock.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
 
@@ -107,8 +110,10 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 
 ### Rendering hosts
 
+- [Arona](https://github.com/djobbo/arona) - Renders components as Discord and Slack messages.
 - [Effect SwiftUI](https://github.com/tanvesh01/effect-swiftui) - Renders components as native SwiftUI views on macOS and iOS, with no web view.
 - [Effect UI on Nitro UI](https://github.com/goetzrobin/effect-ui-on-nitro-ui) - Draws real UIKit views from the main thread, with each trade-off demoed on screen.
+- [effect-rune](https://github.com/just-be-dev/effect-rune) - Native windows through Rune, with the app running in embedded QuickJS.
 - [effect-ui-emacs](https://github.com/joshkoshbgosh/effect-ui-emacs) - Renders components into Emacs buffers, mode lines, and frames.
 - [effect-ui-three](https://github.com/filipfalcon/effect-ui-three) - Three.js scenes as Effect UI components, like React Three Fiber for React.
 - [NativeScript Effect UI](https://github.com/nstudio/ns-effect-ui) - Runs Effect UI views and kit components on native iOS, Android, and desktop.
@@ -129,18 +134,20 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 
 - [Animus](https://github.com/codecaaron/animus/tree/main/packages/effect-ui) - Typed style builder that extracts static CSS at build time.
 - [arcadekit Effect UI](https://github.com/lucasthevenet/arcadekit/tree/main/packages/effect-ui) - Plays arcadekit browser games on a canvas, wired in as Subscriptions and Commands.
-- [foldkit-viz](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/foldkit-viz) - Charting primitives with Effect UI renderers, no D3 required.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
 - [effect-ui-extra](https://github.com/MaxFabian25/effect-ui-extra) - WAI-ARIA pattern and RTL checks, an OKLCH theme and contrast engine, and widgets for the Effect UI kit.
 - [effect-ui-openui](https://github.com/knownasilya/effect-ui-openui) - OpenUI Lang bindings that render streamed, model-generated UI.
 - [effect-ui-tsx](https://github.com/priemskiyyy/effect-ui-tsx) - Write components as a model, a controller, and a plain TSX view.
+- [foldkit-viz](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/foldkit-viz) - Charting primitives with Effect UI renderers, no D3 required.
+- [MoonBit Effect UI](https://github.com/opraying/mbt-effect-ui) - Effect UI ported to MoonBit, with the same components, views, and hosts.
 - [Pleat](https://github.com/Manzanita-Research/pleat) - Algebraic typed styles compiled to atomic CSS, piped onto `Html` builders.
 
 ## Tools
 
 - [Alchemy](https://github.com/alchemy-run/alchemy/blob/main/website/src/content/docs/cloudflare/frontend/effect-ui.mdx) - Deploy browser-only, prerendered, or SSR apps to Cloudflare, AWS, and more.
 - [Astro Effect UI](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/astro-effect-ui) - Astro renderer for server-rendered components and hydrated islands.
+- [cafe-stack](https://github.com/just-be-dev/cafe-stack) - Cloudflare starter with Effect UI, Effect RPC, Alchemy, and Bun.
 - [effect-ui-vite](https://github.com/ronanyeah/effect-ui-vite) - Vite starter with strictest TypeScript and lint bans on type escape hatches.
 - [NativeScript compiler](https://github.com/nstudio/nativescript-compiler/tree/main/packages/effect-ui) - Compiles NativeScript Effect UI apps to Swift and Kotlin, with no JavaScript runtime.
 - [OpenComponents template](https://github.com/opencomponents/vite-templates/tree/main/packages/create-oc/templates/esm.effect) - `create-oc` template for server-rendered micro frontends.
