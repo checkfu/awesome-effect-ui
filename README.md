@@ -100,7 +100,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Optio](https://github.com/mariusom/optio) - Time and motion study app for phones on the shop floor.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Site migrating from Foldkit page by page, with both running side by side.
-- [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-dashboard) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
+- [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit/dashboard/ui) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [SellMyLot](https://github.com/nikhilsnayak/sellmylot) - Live auctions on Cloudflare Durable Objects, with last-second bids extending the clock.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
