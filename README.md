@@ -21,7 +21,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Live demos](https://ui.effect.website/) - The launch page, with interactive demos and the DevTools overlay.
 - [Official guide](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/index.md) - Overview of `effect/ui` and a map of its topic guides.
 - [Component Party](https://github.com/matschik/component-party.dev/tree/main/content) - Effect UI snippets side by side with React and other frameworks.
-- [js-framework-benchmark results](https://github.com/Effect-TS/ui/blob/main/packages/ui/benchmark/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
+- [js-framework-benchmark results](https://github.com/Effect-TS/effect/blob/main/packages/effect/benchmark/ui/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
 - [Effect Discord](https://discord.gg/effect-ts) - Effect's community chat, the place to ask questions.
 
 ## Official packages
@@ -52,22 +52,22 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 
 ### Official
 
-- [Auth](https://github.com/Effect-TS/ui/tree/main/examples/auth) - Logged-in and logged-out routes with a session service.
-- [Canvas art](https://github.com/Effect-TS/ui/tree/main/examples/canvas-art) - Canvas shapes derived from the model, animated by a frame subscription.
-- [Counter](https://github.com/Effect-TS/ui/tree/main/examples/counter) - The quick start with kit buttons, a Story test, and DevTools cases.
-- [Counters](https://github.com/Effect-TS/ui/tree/main/examples/counters) - A parent rendering keyed child components that keep their own state.
-- [Domains](https://github.com/Effect-TS/ui/tree/main/examples/domains) - Server rendering and hydration, with one `HttpApi` shared by client and server.
-- [File preview](https://github.com/Effect-TS/ui/tree/main/examples/file-preview) - Read a chosen file in a cancellable command, covered by a Play test.
-- [Interrupting commands](https://github.com/Effect-TS/ui/tree/main/examples/interrupting-commands) - Cancel concurrent uploads one at a time or all at once.
-- [Launch page](https://github.com/Effect-TS/ui/tree/main/examples/launch) - Source of ui.effect.website, with live demos and the DevTools overlay.
+- [Auth](https://github.com/Effect-TS/effect/tree/main/examples/ui/auth) - Logged-in and logged-out routes with a session service.
+- [Canvas art](https://github.com/Effect-TS/effect/tree/main/examples/ui/canvas-art) - Canvas shapes derived from the model, animated by a frame subscription.
+- [Counter](https://github.com/Effect-TS/effect/tree/main/examples/ui/counter) - The quick start with kit buttons, a Story test, and DevTools cases.
+- [Counters](https://github.com/Effect-TS/effect/tree/main/examples/ui/counters) - A parent rendering keyed child components that keep their own state.
+- [Domains](https://github.com/Effect-TS/effect/tree/main/examples/ui/domains) - Server rendering and hydration, with one `HttpApi` shared by client and server.
+- [File preview](https://github.com/Effect-TS/effect/tree/main/examples/ui/file-preview) - Read a chosen file in a cancellable command, covered by a Play test.
+- [Interrupting commands](https://github.com/Effect-TS/effect/tree/main/examples/ui/interrupting-commands) - Cancel concurrent uploads one at a time or all at once.
+- [Launch page](https://github.com/Effect-TS/effect/tree/main/examples/ui/launch) - Source of ui.effect.website, with live demos and the DevTools overlay.
 - [Native](https://github.com/Effect-TS/effect/tree/main/examples/ui/native) - Expo app with native routing, deep links, and list animations.
 - [Native macOS](https://github.com/Effect-TS/effect/tree/main/examples/ui/native-macos) - The native screens as a macOS app on react-native-macos.
-- [Routing](https://github.com/Effect-TS/ui/tree/main/examples/routing) - Typed routes with Schema params, a lazy page, and a query.
-- [Routing TUI](https://github.com/Effect-TS/ui/tree/main/examples/routing-tui) - Terminal issue tracker navigating with the router's screen stack.
-- [Snake](https://github.com/Effect-TS/ui/tree/main/examples/snake) - Browser game with Story, Scene, and Play tests.
-- [Snake TUI](https://github.com/Effect-TS/ui/tree/main/examples/snake-tui) - Terminal port of the web game that reuses its domain logic.
-- [Virtual list](https://github.com/Effect-TS/ui/tree/main/examples/virtual-list) - Virtualized chat, table, and grid demos.
-- [Web components](https://github.com/Effect-TS/ui/tree/main/examples/web-components) - Shoelace and other custom elements with Schema-typed properties and events.
+- [Routing](https://github.com/Effect-TS/effect/tree/main/examples/ui/routing) - Typed routes with Schema params, a lazy page, and a query.
+- [Routing TUI](https://github.com/Effect-TS/effect/tree/main/examples/ui/routing-tui) - Terminal issue tracker navigating with the router's screen stack.
+- [Snake](https://github.com/Effect-TS/effect/tree/main/examples/ui/snake) - Browser game with Story, Scene, and Play tests.
+- [Snake TUI](https://github.com/Effect-TS/effect/tree/main/examples/ui/snake-tui) - Terminal port of the web game that reuses its domain logic.
+- [Virtual list](https://github.com/Effect-TS/effect/tree/main/examples/ui/virtual-list) - Virtualized chat, table, and grid demos.
+- [Web components](https://github.com/Effect-TS/effect/tree/main/examples/ui/web-components) - Shoelace and other custom elements with Schema-typed properties and events.
 
 ### Community
 
