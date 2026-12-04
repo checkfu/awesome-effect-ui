@@ -176,6 +176,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Big Plans (November 2026)](https://www.youtube.com/watch?v=9E4M8I-4yHs) - Foldkit joins Effect, and Effect UI emerges from it.
 - [Effect Miami #3 (November 2026)](https://www.youtube.com/watch?v=BA1lV8JgUqM) - Devin Jameson on one Effect approach to frontend, for agents and humans.
 - [Effect Office Hours 56 (November 2026)](https://www.youtube.com/watch?v=EbrjgWnOfX4) - Devin Jameson walks through Effect UI's design the day before launch.
+- [Effect Office Hours 57 (December 2026)](https://www.youtube.com/watch?v=X07KNePoPZw) - Two-hour Effect UI session after it shipped in `effect` 4.2.
 
 ## Contributing
 
