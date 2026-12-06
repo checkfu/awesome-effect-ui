@@ -76,7 +76,6 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [effect-ui-ssr-lazy-routes](https://github.com/patroza/effect-ui-ssr-lazy-routes) - SSR with per-route chunks, per-page RPC clients, and bundle checks.
 - [Folio Kanban](https://github.com/igouss/folio-kanban-tea) - One Kanban app on DOM, Zed's GPUI, and Android Fabric hosts.
 - [Reelshelf Discord Activity](https://github.com/PlusCosmic/reelshelf/tree/main/frontend/src/components/Activity) - Effect UI slice of a live React app, built on Discord's Embedded App SDK.
-- [repo-dive](https://github.com/kachkaev/repo-dive/tree/main/dashboard-effect-ui) - React dashboard port, with a checklist for carrying React changes over.
 - [Streamsy issue tracker](https://github.com/gingerhendrix/streamsy/tree/main/examples/issue-tracker-demo-effect-ui) - Sync engine wrapped as queries and commands, with optimistic writes.
 - [web-framework-comparison](https://github.com/rhino-labs/web-framework-comparison) - One site in seven frameworks, Effect UI included, measured for JS weight and LCP.
 
@@ -101,10 +100,11 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [OpenAgents](https://github.com/OpenAgentsInc/openagents) - Open coding agents whose web, mobile, and desktop surfaces share one Effect UI frontend.
 - [Optio](https://github.com/mariusom/optio) - Time and motion study app for phones on the shop floor.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
-- [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Site migrating from Foldkit page by page, with both running side by side.
+- [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Agentic TypeScript reference stack whose web app moved fully from Foldkit to Effect UI.
+- [repo-dive](https://github.com/kachkaev/repo-dive/tree/main/dashboard) - Git history dashboard that moved from React to Effect UI, keeping React as a fallback.
 - [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit/dashboard/ui) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
-- [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [SellMyLot](https://github.com/nikhilsnayak/sellmylot) - Live auctions on Cloudflare Durable Objects, with last-second bids extending the clock.
+- [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
 
@@ -129,7 +129,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Effect UI SDK bindings](https://github.com/boozedog/effect-ui-sdk) - Typed bindings for Vercel UI SDK's web components.
 - [effect-ui-dnd](https://github.com/Butch78/effect-ui-dnd) - Headless drag and drop with keyboard and screen reader support.
 - [effectcn](https://github.com/Effect-TS/effectcn) - Copy-in Tailwind components built on the Effect UI kit.
-- [Fridgedoor Carousel](https://github.com/jer-k/fridgedoor/tree/main/packages/carousel) - Headless swipeable pager, carousel, and lightbox.
+- [Fridgedoor Components](https://github.com/jer-k/fridgedoor/tree/main/packages/components) - Headless pager, carousel, lightbox, and drag and drop.
 - [shadcn-effect](https://github.com/shadcn-labs/shadcn-effect) - Port of shadcn/ui on the Effect UI kit, installable through the shadcn CLI.
 - [UiContext](https://github.com/checkfu/uicontext) - UI kit built on Effect UI and StyleX.
 - [Weft](https://github.com/kndwin/weft) - Themeable copy-in components for web, terminal, and native.
