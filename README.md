@@ -118,6 +118,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [effect-rune](https://github.com/just-be-dev/effect-rune) - Native windows through Rune, with the app running in embedded QuickJS.
 - [effect-ui-emacs](https://github.com/joshkoshbgosh/effect-ui-emacs) - Renders components into Emacs buffers, mode lines, and frames.
 - [effect-ui-qt](https://github.com/jpowersdev/effect-ui-qt) - Qt 6 desktop host on NodeGui, with native widgets and menus.
+- [effect-ui-react](https://github.com/nickbreaton/effect-ui-react) - Renders components through React, so the React ecosystem works without hooks.
 - [effect-ui-three](https://github.com/filipfalcon/effect-ui-three) - Three.js scenes as Effect UI components, like React Three Fiber for React.
 - [NativeScript Effect UI](https://github.com/nstudio/ns-effect-ui) - Runs Effect UI views and kit components on native iOS, Android, and desktop.
 - [PocketJS host](https://github.com/pocket-nexus/ax333/tree/main/adapters/effect-ui) - Draws components as native pixels through PocketJS, tested on a real Sony PSP.
