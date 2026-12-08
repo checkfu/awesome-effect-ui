@@ -88,7 +88,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Bunnings Lite](https://github.com/tim-smart/bunnings-lite) - Hardware store client with favourites synced through an encrypted event log.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe and meal planner with encrypted sync.
 - [Claptraps](https://github.com/eersnington/rivet-claptrap) - Client that streams and steers background AI agents.
-- [Effective Analytics Workbench](https://github.com/dsiem/effective-analytics-workbench) - Databricks analytics starter with Genie chat and maps.
+- [Effective Analytics](https://github.com/dsiem/effective-analytics) - Analytics apps with typed SQL, Databricks Genie chat, and explorable tables.
 - [elianiva.com](https://github.com/elianiva/elianiva.com) - Personal site whose islands hydrate when visible or idle.
 - [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web) - Real-time chat client whose screens are shared with an iOS app.
 - [invoice](https://github.com/Vicentesan/invoice) - Billing editor with a live PDF preview, sharing its domain with a CLI.
@@ -107,6 +107,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
+- [verbum](https://github.com/ivanmaierg/verbum) - Terminal Bible reader on the OpenTUI host, with an offline cache.
 
 ## Libraries
 
@@ -152,6 +153,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Alchemy](https://github.com/alchemy-run/alchemy/blob/main/website/src/content/docs/cloudflare/frontend/effect-ui.mdx) - Deploy browser-only, prerendered, or SSR apps to Cloudflare, AWS, and more.
 - [Astro Effect UI](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/astro-effect-ui) - Astro renderer for server-rendered components and hydrated islands.
 - [cafe-stack](https://github.com/just-be-dev/cafe-stack) - Cloudflare starter with Effect UI, Effect RPC, Alchemy, and Bun.
+- [corte](https://github.com/fedeya/corte) - Agent-written videos whose frames are Effect UI components, with voices, music, and captions.
 - [effect-ui-vite](https://github.com/ronanyeah/effect-ui-vite) - Vite starter with strictest TypeScript and lint bans on type escape hatches.
 - [NativeScript compiler](https://github.com/nstudio/nativescript-compiler/tree/main/packages/effect-ui) - Compiles NativeScript Effect UI apps to Swift and Kotlin, with no JavaScript runtime.
 - [OpenComponents template](https://github.com/opencomponents/vite-templates/tree/main/packages/create-oc/templates/esm.effect) - `create-oc` template for server-rendered micro frontends.
