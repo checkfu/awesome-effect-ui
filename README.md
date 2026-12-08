@@ -2,7 +2,7 @@
 
 A curated list of resources for Effect UI, the [Effect](https://effect.website/) frontend library. Each component is its own Elm Architecture program, and one core renders to the DOM, server, terminal, and native.
 
-Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui), its preview repo, is archived.
+Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42). [Effect-TS/ui](https://github.com/Effect-TS/ui), its preview repo, is archived.
 
 ## Contents
 
@@ -20,6 +20,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Introducing Effect UI](https://effect.website/blog/effect-ui) - The official announcement: why it exists and what a component looks like.
 - [Live demos](https://ui.effect.website/) - The launch page, with interactive demos and the DevTools overlay.
 - [Official guide](https://github.com/Effect-TS/effect/blob/main/ai-docs/src/90_ui/index.md) - Overview of `effect/ui` and a map of its topic guides.
+- [Trying Effect UI](https://azukiazusa.dev/en/blog/try-effect-ui) - Tutorial building a task manager with Commands, a headless Dialog, and Story tests.
 - [Component Party](https://github.com/matschik/component-party.dev/tree/main/content) - Effect UI snippets side by side with React and other frameworks.
 - [js-framework-benchmark results](https://github.com/Effect-TS/effect/blob/main/packages/effect/benchmark/ui/js-framework-benchmark/README.md) - Effect UI against Foldkit, React, Vue, Svelte, and Solid, with methodology.
 - [Effect Discord](https://discord.gg/effect-ts) - Effect's community chat, the place to ask questions.
@@ -71,6 +72,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 
 ### Community
 
+- [effect-coffee-shop](https://github.com/kevinmichaelchen/effect-coffee-shop) - Event-sourced coffee shop on Cloudflare with passkeys and live order feeds.
 - [effect-ui-crossfilter](https://github.com/willium/effect-ui-crossfilter) - Crossfilters a million flights with DuckDB-WASM, cancelling superseded queries.
 - [effect-ui-playground](https://github.com/aldotestino/effect-ui-playground) - One component's logic shared by web, terminal, and native views.
 - [effect-ui-ssr-lazy-routes](https://github.com/patroza/effect-ui-ssr-lazy-routes) - SSR with per-route chunks, per-page RPC clients, and bundle checks.
@@ -99,6 +101,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Munch Manor](https://github.com/Tanner-Scadden/munch-manor) - Co-op pixel-art zombie shooter with seeded replays.
 - [OpenAgents](https://github.com/OpenAgentsInc/openagents) - Open coding agents whose web, mobile, and desktop surfaces share one Effect UI frontend.
 - [Optio](https://github.com/mariusom/optio) - Time and motion study app for phones on the shop floor.
+- [optkit](https://github.com/acoyfellow/optkit) - Email list service on one Cloudflare Worker, with a dashboard, API, and MCP.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Agentic TypeScript reference stack whose web app moved fully from Foldkit to Effect UI.
 - [repo-dive](https://github.com/kachkaev/repo-dive/tree/main/dashboard) - Git history dashboard that moved from React to Effect UI, keeping React as a fallback.
@@ -107,6 +110,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
+- [Token tracker](https://github.com/davis7dotsh/token-tracker) - Usage tracker for coding agents, with Effect UI inside SvelteKit routes.
 - [verbum](https://github.com/ivanmaierg/verbum) - Terminal Bible reader on the OpenTUI host, with an offline cache.
 
 ## Libraries
@@ -130,7 +134,10 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Effect UI SDK bindings](https://github.com/boozedog/effect-ui-sdk) - Typed bindings for Vercel UI SDK's web components.
 - [effect-ui-dnd](https://github.com/Butch78/effect-ui-dnd) - Headless drag and drop with keyboard and screen reader support.
 - [effectcn](https://github.com/Effect-TS/effectcn) - Copy-in Tailwind components built on the Effect UI kit.
+- [Fluid Functionalism](https://github.com/timhanlon/fluid-functionalism-foldkit) - Port of the Fluid Functionalism design system to Effect UI and Foldkit.
+- [Foldworks](https://github.com/bjacobso/foldworks) - Primitives on Effect UI and StyleX, from design tokens to complete workbenches.
 - [Fridgedoor Components](https://github.com/jer-k/fridgedoor/tree/main/packages/components) - Headless pager, carousel, lightbox, and drag and drop.
+- [Griddle](https://github.com/GriddleGriddle/Griddle) - The Griddle data grid rebuilt as an Effect UI component, with plugins.
 - [shadcn-effect](https://github.com/shadcn-labs/shadcn-effect) - Port of shadcn/ui on the Effect UI kit, installable through the shadcn CLI.
 - [UiContext](https://github.com/checkfu/uicontext) - UI kit built on Effect UI and StyleX.
 - [Weft](https://github.com/kndwin/weft) - Themeable copy-in components for web, terminal, and native.
@@ -140,6 +147,7 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [Animus](https://github.com/codecaaron/animus/tree/main/packages/effect-ui) - Typed style builder that extracts static CSS at build time.
 - [arcadekit Effect UI](https://github.com/lucasthevenet/arcadekit/tree/main/packages/effect-ui) - Plays arcadekit browser games on a canvas, wired in as Subscriptions and Commands.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
+- [effect-kinetic](https://github.com/satisfies-labs/effect-kinetic) - Motion animations as mounts, with gestures reported back as messages.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
 - [effect-ui-extra](https://github.com/MaxFabian25/effect-ui-extra) - WAI-ARIA pattern and RTL checks, an OKLCH theme and contrast engine, and widgets for the Effect UI kit.
 - [effect-ui-openui](https://github.com/knownasilya/effect-ui-openui) - OpenUI Lang bindings that render streamed, model-generated UI.
@@ -147,6 +155,8 @@ Effect UI ships in `effect` 4.2. [Effect-TS/ui](https://github.com/Effect-TS/ui)
 - [foldkit-viz](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/foldkit-viz) - Charting primitives with Effect UI renderers, no D3 required.
 - [MoonBit Effect UI](https://github.com/opraying/mbt-effect-ui) - Effect UI ported to MoonBit, with the same components, views, and hosts.
 - [Pleat](https://github.com/Manzanita-Research/pleat) - Algebraic typed styles compiled to atomic CSS, piped onto `Html` builders.
+- [qadi](https://github.com/leaderiop/qadi/tree/main/packages/effect-ui) - Authorization decisions as queries, with headless `Can` and `Cannot`.
+- [Session Kit](https://github.com/monarcode/session-kit/tree/main/src/effect-ui) - Schema-driven auth sessions, with an owner component and hydration.
 
 ## Tools
 
