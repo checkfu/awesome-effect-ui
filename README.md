@@ -58,6 +58,7 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [Counter](https://github.com/Effect-TS/effect/tree/main/examples/ui/counter) - The quick start with kit buttons, a Story test, and DevTools cases.
 - [Counters](https://github.com/Effect-TS/effect/tree/main/examples/ui/counters) - A parent rendering keyed child components that keep their own state.
 - [Domains](https://github.com/Effect-TS/effect/tree/main/examples/ui/domains) - Server rendering and hydration, with one `HttpApi` shared by client and server.
+- [Effect Days 2026 workshop](https://github.com/Effect-TS/effect-days-2026-workshop) - Live audience polling app on a Durable Object, with workshop slides.
 - [File preview](https://github.com/Effect-TS/effect/tree/main/examples/ui/file-preview) - Read a chosen file in a cancellable command, covered by a Play test.
 - [Interrupting commands](https://github.com/Effect-TS/effect/tree/main/examples/ui/interrupting-commands) - Cancel concurrent uploads one at a time or all at once.
 - [Launch page](https://github.com/Effect-TS/effect/tree/main/examples/ui/launch) - Source of ui.effect.website, with live demos and the DevTools overlay.
@@ -68,6 +69,7 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [Snake](https://github.com/Effect-TS/effect/tree/main/examples/ui/snake) - Browser game with Story, Scene, and Play tests.
 - [Snake TUI](https://github.com/Effect-TS/effect/tree/main/examples/ui/snake-tui) - Terminal port of the web game that reuses its domain logic.
 - [Virtual list](https://github.com/Effect-TS/effect/tree/main/examples/ui/virtual-list) - Virtualized chat, table, and grid demos.
+- [Weather](https://github.com/Effect-TS/effect/tree/main/examples/ui/weather) - Zip code forecast through an injected `HttpClient`, ported from Foldkit.
 - [Web components](https://github.com/Effect-TS/effect/tree/main/examples/ui/web-components) - Shoelace and other custom elements with Schema-typed properties and events.
 
 ### Community
@@ -86,6 +88,7 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [agent-feed](https://github.com/ryanlanciaux/agent-feed) - Local X-style feed for posting to and steering coding agents.
 - [attn](https://github.com/SolenesInc/attn/tree/main/mobile/app) - Phone app for an agent-session hub, on native Effect UI with encrypted push.
 - [Bafle](https://github.com/5h1rU/bafle/tree/main/packages/web) - Audius music player whose pages swap only once data and art are ready.
+- [Bark](https://github.com/Makisuo/bark) - Arc-style Chromium browser whose own interface is Effect UI.
 - [blank](https://github.com/acoyfellow/blank) - Task board for parallel coding agents on a Cloudflare Durable Object.
 - [Bunnings Lite](https://github.com/tim-smart/bunnings-lite) - Hardware store client with favourites synced through an encrypted event log.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe and meal planner with encrypted sync.
@@ -107,6 +110,7 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [repo-dive](https://github.com/kachkaev/repo-dive/tree/main/dashboard) - Git history dashboard that moved from React to Effect UI, keeping React as a fallback.
 - [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit/dashboard/ui) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
 - [SellMyLot](https://github.com/nikhilsnayak/sellmylot) - Live auctions on Cloudflare Durable Objects, with last-second bids extending the clock.
+- [Spore](https://github.com/acoyfellow/spore) - Linux in a Durable Object, with an Effect UI workbench for files, terminal, and Git.
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
 - [Tango Video Search](https://github.com/rtzll/tango-video-search) - Faceted search, server-rendered on Cloudflare Workers and hydrated.
