@@ -126,6 +126,7 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [Arona](https://github.com/djobbo/arona) - Renders components as Discord and Slack messages.
 - [Effect SwiftUI](https://github.com/tanvesh01/effect-swiftui) - Renders components as native SwiftUI views on macOS and iOS, with no web view.
 - [Effect UI on Nitro UI](https://github.com/goetzrobin/effect-ui-on-nitro-ui) - Draws real UIKit views from the main thread, with each trade-off demoed on screen.
+- [effect-gpui](https://github.com/utopyin/effect-gpui) - Native desktop apps drawn by GPUI, with Effect Atom, hot reload and prebuilt hosts.
 - [effect-rune](https://github.com/just-be-dev/effect-rune) - Native windows through Rune, with the app running in embedded QuickJS.
 - [effect-ui-canvas](https://github.com/neolectron/effect-ui-canvas) - Paints components straight to any Canvas 2D, with Yoga layout and damage tracking.
 - [effect-ui-emacs](https://github.com/joshkoshbgosh/effect-ui-emacs) - Renders components into Emacs buffers, mode lines, and frames.
