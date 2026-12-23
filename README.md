@@ -76,6 +76,7 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 
 ### Community
 
+- [effect-cloudflare-realtime](https://github.com/third774/effect-cloudflare-webrtc/tree/main/apps/effect-cloudflare-realtime) - Video calls on Cloudflare, with each room a cluster entity on a Durable Object.
 - [effect-coffee-shop](https://github.com/kevinmichaelchen/effect-coffee-shop) - Event-sourced coffee shop on Cloudflare with passkeys and live order feeds.
 - [effect-ui-crossfilter](https://github.com/willium/effect-ui-crossfilter) - Crossfilters a million flights with DuckDB-WASM, cancelling superseded queries.
 - [effect-ui-playground](https://github.com/aldotestino/effect-ui-playground) - One component's logic shared by web, terminal, and native views.
@@ -95,26 +96,36 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [Bunnings Lite](https://github.com/tim-smart/bunnings-lite) - Hardware store client with favourites synced through an encrypted event log.
 - [Cheffect](https://github.com/tim-smart/cheffect-eui) - Local-first recipe and meal planner with encrypted sync.
 - [Claptraps](https://github.com/eersnington/rivet-claptrap) - Client that streams and steers background AI agents.
+- [Crayon Castle](https://github.com/mmarinovic/crayon-castle) - More than 80 coloring and drawing games for kids, playable before they can read.
 - [DataDan](https://github.com/danzabrotski/DataDan) - Desktop PostgreSQL client on Tauri and Rust, with an Effect UI frontend.
 - [Effective Analytics](https://github.com/dsiem/effective-analytics) - Analytics apps with typed SQL, Databricks Genie chat, and explorable tables.
 - [elianiva.com](https://github.com/elianiva/elianiva.com) - Personal site whose islands hydrate when visible or idle.
+- [Executor Browse](https://github.com/UsefulSoftwareCo/executor-browse/tree/main/browser/shell) - Chromium browser that syncs signed-in sessions across devices, with an Effect UI shell.
 - [Falkara Workspace](https://github.com/falkara/workspace/tree/main/applications/editor) - Editor for composing software from Lean-proven pieces.
+- [FleetFrog](https://github.com/jameswyse/fleetfrog) - Self-hosted dashboard for repos and coding agents across all your machines.
 - [Hazel Chat](https://github.com/MapleTechLabs/hazel/tree/main/apps/web) - Real-time chat client whose screens are shared with an iOS app.
 - [invoice](https://github.com/Vicentesan/invoice) - Billing editor with a live PDF preview, sharing its domain with a CLI.
 - [Lasso](https://github.com/execution-associates/lasso) - Self-hosted cockpit for coding-agent terminals, with xterm.js inside Effect UI.
 - [LiSCA](https://github.com/keejkrej/lisca) - Microscopy analysis desktop apps for live-cell imaging.
 - [Leaf](https://github.com/max-sixty/leaf) - Generative UI pages for coding agents, moving to Effect UI by milestones.
+- [Manifold](https://github.com/grovemotorco/manifold/tree/main/packages/stack/dashboard) - Dashboard for a Cloudflare webhook relay with retries, signing, and replay.
 - [Maple](https://github.com/MapleTechLabs/maple/tree/main/apps/web) - OpenTelemetry observability dashboard, with Effect UI interactions shown in traces.
 - [MCP Gateway](https://github.com/zaherg/mcp-gateway) - macOS menu-bar app for sharing MCP servers, built on Electrobun.
+- [mori](https://github.com/peter-gy/mori/tree/main/apps/%40mori-web) - Data workspace that opens one marimo notebook as linked canvas, graph, and notebook views.
 - [Munch Manor](https://github.com/Tanner-Scadden/munch-manor) - Co-op pixel-art zombie shooter with seeded replays.
+- [Notara](https://github.com/DnzzL/notara/tree/main/apps/web) - Self-hosted Notion alternative with real-time collaboration, in one SQLite file.
 - [OpenAgents](https://github.com/OpenAgentsInc/openagents) - Open coding agents whose web, mobile, and desktop surfaces share one Effect UI frontend.
+- [OpenWorkspace](https://github.com/iivankin/openworkspace) - Team mail, passkey sign-in, and single sign-on in your own Cloudflare account.
 - [Optio](https://github.com/mariusom/optio) - Time and motion study app for phones on the shop floor.
 - [optkit](https://github.com/acoyfellow/optkit) - Email list service on one Cloudflare Worker, with a dashboard, API, and MCP.
+- [Peal](https://github.com/peal-social/peal/tree/main/packages/app) - Social post and ad scheduler where people approve what agents draft.
+- [Qulo](https://github.com/ahargunyllib/qulo/tree/main/apps/web) - Point of sale for billiard halls, with live table timers and a no-signup demo.
 - [Quorum](https://github.com/elianiva/quorum) - Systems design game with a WebGL board inside components.
 - [rat-stack](https://github.com/joelhooks/rat-stack/tree/main/apps/web) - Agentic TypeScript reference stack whose web app moved fully from Foldkit to Effect UI.
 - [repo-dive](https://github.com/kachkaev/repo-dive/tree/main/dashboard) - Git history dashboard that moved from React to Effect UI, keeping React as a fallback.
 - [Samebase](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit/dashboard/ui) - Dashboard of Alchemy deployments, with commits, checks, and pull request previews.
 - [SellMyLot](https://github.com/nikhilsnayak/sellmylot) - Live auctions on Cloudflare Durable Objects, with last-second bids extending the clock.
+- [smolstat](https://github.com/atresnjo/smolstat) - Cookie-free web analytics in one binary, with a live visitor globe.
 - [Spore](https://github.com/acoyfellow/spore) - Linux in a Durable Object, with an Effect UI workbench for files, terminal, and Git.
 - [Store](https://github.com/zohaibakber/store/tree/main/apps/desktop) - Offline-first Electron inventory app with a SQLite replica synced through Durable Objects.
 - [Stream Switcher](https://github.com/devinjameson/stream-switcher) - macOS OBS scene switcher in a Swift web view, tested against a fake OBS server.
@@ -122,12 +133,14 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 - [Teak](https://github.com/praveenjuge/teak/tree/main/apps/web) - Personal library of links, notes and images whose web app is moving from React to Effect UI.
 - [Token tracker](https://github.com/davis7dotsh/token-tracker) - Usage tracker for coding agents, with Effect UI inside SvelteKit routes.
 - [verbum](https://github.com/ivanmaierg/verbum) - Terminal Bible reader on the OpenTUI host, with an offline cache.
+- [WebSystem Control](https://github.com/nmnmcc/wsctl) - Billing and provisioning for web hosts, with a demo that runs entirely in the browser.
 
 ## Libraries
 
 ### Rendering hosts
 
 - [Arona](https://github.com/djobbo/arona) - Renders components as Discord and Slack messages.
+- [Broadside](https://github.com/nikhilsnayak/broadside) - Renders components to emails and PDFs, as ports of react-email and react-pdf.
 - [Effect SwiftUI](https://github.com/tanvesh01/effect-swiftui) - Renders components as native SwiftUI views on macOS and iOS, with no web view.
 - [Effect UI on Nitro UI](https://github.com/goetzrobin/effect-ui-on-nitro-ui) - Draws real UIKit views from the main thread, with each trade-off demoed on screen.
 - [effect-gpui](https://github.com/utopyin/effect-gpui) - Native desktop apps drawn by GPUI, with Effect Atom, hot reload and prebuilt hosts.
@@ -144,16 +157,20 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 
 ### Components
 
+- [astryx-effect](https://github.com/mw10013/astryx-effect) - Port of Meta's Astryx design system on the Effect UI kit.
 - [Better Auth UI](https://github.com/better-auth-ui/better-auth-ui/tree/main/packages/effect-ui) - Sign-in, account and organization views for Better Auth, installable as an effectcn registry.
+- [crease/ui](https://github.com/Potti1234/creaseui/tree/main/effect-ui) - Installable shadcn-style components in Tailwind, StyleX, or Pleat.
 - [Effect UI SDK bindings](https://github.com/boozedog/effect-ui-sdk) - Typed bindings for Vercel UI SDK's web components.
 - [effect-table](https://github.com/tonycastanheira/effect-table) - Headless data tables with Schema state, like TanStack Table for Effect.
 - [effect-ui-dnd](https://github.com/Butch78/effect-ui-dnd) - Headless drag and drop with keyboard and screen reader support.
 - [effectcn](https://github.com/Effect-TS/effectcn) - Copy-in Tailwind components built on the Effect UI kit.
+- [effected-editor](https://github.com/chr33s/effected/tree/main/packages/editor) - Rich text editor with Schema-validated documents, inspired by Tiptap.
 - [Fibre UI](https://github.com/tonycastanheira/fibre-ui) - Design system with themes as Schemas and 160+ copy-in components.
 - [Fluid Functionalism](https://github.com/timhanlon/fluid-functionalism-foldkit) - Port of the Fluid Functionalism design system to Effect UI and Foldkit.
 - [Foldworks](https://github.com/bjacobso/foldworks) - Primitives on Effect UI and StyleX, from design tokens to complete workbenches.
 - [Fridgedoor Components](https://github.com/jer-k/fridgedoor/tree/main/packages/components) - Headless pager, carousel, lightbox, and drag and drop.
 - [Griddle](https://github.com/GriddleGriddle/Griddle) - The Griddle data grid rebuilt as an Effect UI component, with plugins.
+- [Kutur UI](https://github.com/kutur-labs/kit/tree/main/packages/effect-ui) - 43 components on the Effect UI kit, themed with typed recipes and tokens.
 - [Material 3](https://github.com/nmnmcc/material) - Material Design 3 Expressive components, with docs that ship in the package.
 - [shadcn-effect](https://github.com/shadcn-labs/shadcn-effect) - Port of shadcn/ui on the Effect UI kit, installable through the shadcn CLI.
 - [Tessera](https://github.com/MapleTechLabs/tessera) - Shared controls, tokens, and web and native renderers behind Hazel and Bark.
@@ -163,15 +180,20 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 ### Other
 
 - [Animus](https://github.com/codecaaron/animus/tree/main/packages/effect-ui) - Typed style builder that extracts static CSS at build time.
-- [arcadekit UI](https://github.com/lucasthevenet/arcadekit/tree/main/packages/arcadekit/src/ui) - Effect UI overlays mounted over arcadekit browser game scenes.
+- [arcadekit UI](https://github.com/lucasthevenet/arcadekit/blob/main/apps/docs/src/content/docs/guides/ui.md) - Effect UI overlays mounted over arcadekit browser game scenes.
 - [Confect UI](https://github.com/rjdellecese/confect/tree/main/packages/ui) - Convex queries, mutations and optimistic updates for Effect UI.
 - [Effect UI Route Tree](https://github.com/cill-i-am/effect-ui-route-tree) - Nested routes with scoped guards, shared loaders, and cleanup.
+- [effect-diagram](https://github.com/mannyc2/effect-diagram) - 33 Mermaid-compatible diagram types as Schema data, with a live Effect UI board.
 - [effect-kinetic](https://github.com/satisfies-labs/effect-kinetic) - Motion animations as mounts, with gestures reported back as messages.
 - [effect-ui-agent](https://github.com/MaxFabian25/effect-ui-agent) - Lets AI agents read state and run allow-listed, Schema-validated actions.
 - [effect-ui-extra](https://github.com/MaxFabian25/effect-ui-extra) - WAI-ARIA pattern and RTL checks, an OKLCH theme and contrast engine, and widgets for the Effect UI kit.
 - [effect-ui-openui](https://github.com/knownasilya/effect-ui-openui) - OpenUI Lang bindings that render streamed, model-generated UI.
 - [effect-ui-tsx](https://github.com/priemskiyyy/effect-ui-tsx) - Write components as a model, a controller, and a plain TSX view.
+- [fate](https://github.com/nkzw-tech/fate/blob/main/docs/integrations/effect.md) - Data client whose requests and live views become Atoms in Effect UI.
 - [foldkit-viz](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/foldkit-viz) - Charting primitives with Effect UI renderers, no D3 required.
+- [hyper-effect](https://github.com/Potti1234/hyper-effect) - Runs components in server sessions and morphs the page through Datastar.
+- [inertia-effect-ui](https://github.com/DnzzL/inertia-effect-ui) - Inertia v3 adapter for Effect UI pages served by Laravel and other backends.
+- [json-render-effect-ui](https://github.com/edmundmiller/json-render-effect-ui) - Renders json-render specs as Effect UI views that send your own messages.
 - [MoonBit Effect UI](https://github.com/opraying/mbt-effect-ui) - Effect UI ported to MoonBit, with the same components, views, and hosts.
 - [Pleat](https://github.com/Manzanita-Research/pleat) - Algebraic typed styles compiled to atomic CSS, piped onto `Html` builders.
 - [qadi](https://github.com/leaderiop/qadi/tree/main/packages/effect-ui) - Authorization decisions as queries, with headless `Can` and `Cannot`.
@@ -180,18 +202,21 @@ Effect UI ships in [`effect` 4.2](https://effect.website/blog/releases/effect/42
 ## Tools
 
 - [Alchemy](https://github.com/alchemy-run/alchemy/blob/main/website/src/content/docs/cloudflare/frontend/effect-ui.mdx) - Deploy browser-only, prerendered, or SSR apps to Cloudflare, AWS, and more.
+- [annotator-effect](https://github.com/benjaminmodayil/annotator-effect) - Overlay for annotating live elements and copying source-located prompts for agents.
 - [Astro Effect UI](https://github.com/opsydyn/fold-kit-experiments/tree/main/packages/astro-effect-ui) - Astro renderer for server-rendered components and hydrated islands.
 - [cafe-stack](https://github.com/just-be-dev/cafe-stack) - Cloudflare starter with Effect UI, Effect RPC, Alchemy, and Bun.
 - [corte](https://github.com/fedeya/corte) - Agent-written videos whose frames are Effect UI components, with voices, music, and captions.
 - [Effect Traits](https://github.com/devinjameson/effect-traits) - Coding rules for agents working on Effect and Effect UI projects.
 - [effect-ui-storybook](https://github.com/danieljvdm/effect-ui-storybook) - Component workbench with Schema-driven controls and no runtime dependencies.
 - [effect-ui-vite](https://github.com/ronanyeah/effect-ui-vite) - Vite starter with strictest TypeScript and lint bans on type escape hatches.
+- [effect-ui-wrappers](https://github.com/wc-toolkit/effect-ui-wrappers) - Generates typed Effect UI bindings from a Custom Elements Manifest.
 - [NativeScript compiler](https://github.com/nstudio/nativescript-compiler/tree/main/packages/effect-ui) - Compiles NativeScript Effect UI apps to Swift and Kotlin, with no JavaScript runtime.
 - [OpenComponents template](https://github.com/opencomponents/vite-templates/tree/main/packages/create-oc/templates/esm.effect) - `create-oc` template for server-rendered micro frontends.
 - [oxlint-effect](https://github.com/opsydyn/oxlint-effect) - Oxlint rules that keep I/O and runtime escapes out of update and view code.
 - [Plover](https://github.com/masseater/plover) - Cloudflare Workers framework with server-only modules called over Effect RPC.
 - [purescript-effect](https://github.com/fahmiirsyadk/purescript-effect) - PureScript bindings for Effect, including Effect UI.
 - [Stato](https://github.com/Mumma6/stato) - Docs framework that generates references from Effect code, rendered with Effect UI.
+- [storybook-effect-ui](https://github.com/jer-k/fridgedoor/tree/main/packages/storybook-effect-ui) - Storybook 11 framework that mounts components through `BrowserHost`.
 - [thecasebook](https://github.com/ryanlanciaux/thecasebook) - Component gallery with prop controls, replay, and screenshot diffs.
 
 ## Background
